@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chatbot-popup">
+        <!-- Chatbot Header -->
+        <div class="chatbot-header">
+            <div class="header-info">
+                <i id="chatbot-logo"  class='bx bxs-bot'></i>
+                <h2 class="logo-text">Chatbot</h2>
+            </div>
+            <button id="close-chatbot"><i class='bx bx-chevron-down'></i></button>
+        </div>
+
+        <!-- Chatbot body -->
+         <div class="chat-body">
+            <div class="message bot-message">
+                <i  id="bot-avatar" class='bx bxs-bot'></i>
+                <div class="message-text">Hey there 👋<br>
+                How can i help you today?</div>
+            </div>
+            <!-- <div class="message user-message">
+                <div class="message-text">Lorem ipsum dolor sit amet, consectetur  Blanditiis, soluta!</div>
+            </div>
+            <div class="message bot-message thinking">
+                <i  id="bot-avatar" class='bx bxs-bot'></i>
+                <div class="message-text">
+                    <div class="thinking-indicator">
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div> -->
+         </div>
+
+         <!-- Chatbot footer -->
+          <div class="chat-footer">
+                <form action="#" class="chat-form">
+                    <textarea placeholder="Message...." class="message-input" required></textarea>
+                    <div class="chat-controls">
+                        <button type="button"><i class='bx bx-smile'></i></button>
+                        <button type="button"><i class='bx bx-link-alt'></i></button>
+                        <button type="submit" id="send-message"><i class='bx bx-up-arrow-alt'></i></button>
+                    </div>
+                </form>
+          </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
